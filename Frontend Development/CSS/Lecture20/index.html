@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FlexBox</title>
+    <style>
+      .container {
+        border: 5px solid black;
+        margin: 2px;
+        padding: 2px;
+        background-color: beige;
+        display: flex;
+        flex-direction: row;
+        height: 1200px;
+        flex-wrap: wrap;
+        justify-content: start;
+        align-items: start;
+        align-content: start;
+        /* flex-direction: column-reverse; */
+        /* flex-direction: row-reverse; */
+        /* flex-direction: column; */
+      }
+      .box {
+        height: 200px;
+        width: 200px;
+        border: 2px solod brown;
+        padding: 2px;
+        margin: 2px;
+      }
+      #box1 {
+        background-color: blue;
+        /* order: 500; */
+        flex-shrink: 4;
+      }
+      #box2 {
+        background-color: blueviolet;
+      }
+      #box3 {
+        background-color: aqua;
+      }
+      #box4 {
+        background-color: pink;
+        flex-grow: 5;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="box" id="box1">box1</div>
+      <div class="box" id="box2">box2</div>
+      <div class="box" id="box3">box3</div>
+      <div class="box" id="box4">box4</div>
+    </div>
+  </body>
+</html>
