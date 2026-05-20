@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position Property</title>
+    <style>
+
+        div{
+            border: 2px solid black;
+        }
+
+        img{
+            margin: 10px;
+        }
+
+        .img1{
+            /* position: relative;
+            top: 100px;
+            left: 200px; */
+            /* position: absolute;
+            top: 100px; */
+
+
+        }
+
+        .container{
+            position: relative;
+            height: 8000px;
+            background-color: blue;
+        }
+
+        .img4{
+            position: fixed;
+        }
+
+        .img3{
+            position: sticky;
+            top: 100px;
+        }
+
+        .box{
+            background-color: aquamarine;
+            height: 4000px;
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+    <img src="p1.jpg" alt="Picture1" width="300px" height="300px" class="img1"/>
+    <img src="p2.jpg" alt="Picture2" width="300px" height="300px" class="img2"/>
+    <img src="p3.jpg" alt="Picture3" width="300px" height="300px" class="img3"/>
+    <img src="p4.jpg" alt="Picture4" width="300px" height="300px" class="img4"/>
+    </div>
+    <div class="box">
+
+    </div>
+</body>
+</html>
