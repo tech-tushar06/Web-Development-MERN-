@@ -1,13 +1,12 @@
 import "./App.css";
-import Tittle from "./Tittle.jsx";
+// import MsgBox from "./MsgBox.jsx";
 import ProductTab from "./ProductTab.jsx";
-import MsgBox from "./MsgBox.jsx";
 
 function App() {
   return (
     <>
-      <MsgBox name="Tushar" textColor="yellow" />
-      <ProductTab />
+      {/* <MsgBox userName="Tushar" textColor="yellow" />
+      <MsgBox userName="Tushar" textColor="green" /> */}
     </>
   );
 }
