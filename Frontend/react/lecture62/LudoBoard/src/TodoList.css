@@ -1,0 +1,185 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main Container */
+.todo-container {
+    width: 420px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+
+    animation: fadeIn 0.8s ease;
+}
+
+/* Title */
+.title {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #5a189a;
+    font-size: 32px;
+}
+
+/* Input Section */
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+/* Input */
+.todo-input {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #c77dff;
+    border-radius: 10px;
+    outline: none;
+    font-size: 16px;
+
+    transition: 0.3s;
+}
+
+.todo-input:focus {
+    border-color: #7b2cbf;
+    box-shadow: 0 0 8px rgba(123, 44, 191, 0.4);
+}
+
+/* Buttons */
+button {
+    cursor: pointer;
+    border: none;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+/* Add Button */
+.add-btn {
+    background: #7b2cbf;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 10px;
+}
+
+.add-btn:hover {
+    background: #5a189a;
+    transform: scale(1.05);
+}
+
+/* Todo List */
+.todo-list {
+    list-style: none;
+}
+
+/* Todo Item */
+.todo-item {
+    background: #f8f0ff;
+    padding: 14px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    animation: slideUp 0.4s ease;
+    transition: 0.3s;
+}
+
+.todo-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Actions */
+.actions {
+    display: flex;
+    gap: 8px;
+}
+
+/* Done Button */
+.done-btn {
+    background-color: #2dc653;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+
+.done-btn:hover {
+    background-color: #25a244;
+    transform: scale(1.08);
+}
+
+/* Delete Button */
+.delete-btn {
+    background-color: #ef233c;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+
+.delete-btn:hover {
+    background-color: #d90429;
+    transform: scale(1.08);
+}
+
+/* Mark All Button */
+.mark-all-btn {
+    width: 100%;
+    margin-top: 15px;
+    background: linear-gradient(90deg, #ff9f1c, #ffbf69);
+    color: white;
+    padding: 12px;
+    border-radius: 12px;
+    font-size: 16px;
+}
+
+.mark-all-btn:hover {
+    transform: scale(1.03);
+    opacity: 0.9;
+}
+
+/* Done Task */
+.done {
+    text-decoration: line-through;
+    color: gray;
+    opacity: 0.7;
+
+    transition: 0.3s;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
